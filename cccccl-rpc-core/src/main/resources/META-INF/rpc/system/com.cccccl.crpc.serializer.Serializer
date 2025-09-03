@@ -1,0 +1,2 @@
+json=com.cccccl.crpc.serializer.JsonSerializer
+kryo=com.cccccl.crpc.serializer.KryoSerializer

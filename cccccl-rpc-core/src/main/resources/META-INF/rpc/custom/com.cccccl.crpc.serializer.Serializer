@@ -1,0 +1,3 @@
+jdk=com.cccccl.crpc.serializer.JdkSerializer
+hessian=com.cccccl.crpc.serializer.HessianSerializer
+

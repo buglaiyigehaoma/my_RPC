@@ -1,0 +1,2 @@
+no=com.cccccl.crpc.fault.retry.NoRetryStrategy
+fixedInterval=com.cccccl.crpc.fault.retry.FixedIntervalRetryStrategy

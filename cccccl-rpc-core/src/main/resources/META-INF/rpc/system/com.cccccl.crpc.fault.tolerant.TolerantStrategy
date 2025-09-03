@@ -1,0 +1,4 @@
+failBack=com.cccccl.crpc.fault.tolerant.FailBackTolerantStrategy
+failFast=com.cccccl.crpc.fault.tolerant.FailFastTolerantStrategy
+failOver=com.cccccl.crpc.fault.tolerant.FailOverTolerantStrategy
+failSafe=com.cccccl.crpc.fault.tolerant.FailSafeTolerantStrategy

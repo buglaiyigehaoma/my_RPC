@@ -1,0 +1,3 @@
+roundRobin=com.cccccl.crpc.loadbalancer.RoundRobinLoadBalancer
+random=com.cccccl.crpc.loadbalancer.RandomLoadBalancer
+consistentHash=com.cccccl.crpc.loadbalancer.ConsistentHashLoadBalancer
